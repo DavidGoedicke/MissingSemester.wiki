@@ -1,6 +1,18 @@
 # Comand line 
 There are many different commands available in the command line, each of which is a small program that executes and often manipulates the filesystem or the operating system. Many of the common commands that we will look at moving and copying files, managing ownership of files, and checking your system's resources. 
 
+Download this zip file and open this to a command line. 
+mac and linux: Terminal 
+<details>
+<summary>If you are on Windows</summary>
+wsl follow this link.  ??File system access??(maybe yuse wget)
+</details>
+
+Broken Command examples
+
+``echo "Hello``
+
+
 ## File system (observing)
 * What files are in my folder `ls`. This program has lots of useful command-line arguments try `man ls` to see them all. one useful one is `ls -alh` The `a` means show me all files present including hidden files,`l` outputs them as a list, and `h` converts the file size from bytes to a **h**uman readable format like 15GB or 600MB.
 * Read a file `cat`
