@@ -24,5 +24,14 @@ Broken Command examples
 
 
 ## File system (advanced)
+download a file ``wget``
+verify the source ``sha256``
+run the code ``./``
+It doesn't work, try changing permissions , read a file that you don't have permissions for.. what is the number system means: 777 you helper in need and something you should neverdo!!!   chmod on a downloaded file?? 
+
+
+
 
 ## Operating system resources
+CPU load(Find the runaway thread). python starting a thread 
+python example streaming vs. loading a file completely (performance example) 
